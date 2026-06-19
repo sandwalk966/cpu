@@ -1,0 +1,26 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Tue Jun 16 16:13:41 2026
+| Host         : DESKTOP-OH95T6C running 64-bit major release  (build 9200)
+| Command      : upgrade_project -migrate_output_products
+| Project_Path : D:/12/SCCPUFPGA1/SCCPU_SOC.xpr
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Project Status Summary
+
+1. Project IP Status
+--------------------
+This project contains 1 IP and 0 Block Designs.
+
+
+1.1 Project IP Instances
++------+-------------------------+-------------------------------------+-------------------------------------+
+| Inst | Status                  | Reason                              | Recommendation                      |
+| Name |                         |                                     |                                     |
++------+-------------------------+-------------------------------------+-------------------------------------+
+| imem | Will be Migrated.       |                                     |                                     |
++------+-------------------------+-------------------------------------+-------------------------------------+
+
+
+

@@ -1,0 +1,25 @@
+# Vivado build artifacts
+*.runs/
+*.cache/
+*.hw/
+*.gen/
+*.ip_user_files/
+*.sim/
+
+# Vivado project files (keep source, exclude generated)
+*.xpr
+vivado.jou
+vivado.log
+vivado_*.backup.jou
+vivado_*.backup.log
+
+# ModelSim / Questa build artifacts
+work/
+*.wlf
+*.mpf
+*.cr.mti
+modelsim.ini
+
+# OS files
+Thumbs.db
+.DS_Store
